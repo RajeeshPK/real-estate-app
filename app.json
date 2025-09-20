@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "rajeeshkumaran-app",
-    "slug": "rajeeshkumaran-app",
+    "slug": "dwellio",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "87944c94-23b6-4ef5-b7ef-5ac34d79065b"
+      }
+    },
+    "owner": "rajeeshkumaran"
   }
 }
